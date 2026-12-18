@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Coding Master",
+    "description": "把常用本地编程 CLI 收进统一注册表，并提供由 deepseek-claude-code-starter 改编的工程底座。点击左侧边栏的 Coding Master 图标，可查看 AI 编程代理、代码智能工具与交付工具链的可用性和版本（带缓存）。在对话中，coding_master 工具提供 overview、refresh 与 guide 动作，可按需加载 16 份规则和角色手册。发现过程是只读的：仅在 PATH 中解析已登记命令并执行其固定的版本参数，绝不安装、升级或启动编程工具。底座只增加一段精简的系统提示（不是全局工具门禁）；可在配置中关闭 injectFoundation，或调整 detectionTimeoutMs 与 cacheTtlSeconds；禁用插件即可完全停用。结果仅通过 DSH 的已认证 RPC 提供，不会发送给第三方。"
+  }
+}

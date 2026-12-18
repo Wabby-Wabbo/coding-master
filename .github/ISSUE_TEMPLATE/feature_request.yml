@@ -1,0 +1,51 @@
+name: Feature request
+description: Propose a scoped improvement or a new coding-tool integration.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What are you trying to do, and where does the current version get in the way?
+      placeholder: Describe the concrete workflow and who benefits.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      placeholder: What should Coding Master do? Include a minimal example if possible.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Tool registry or detection
+        - Web panel
+        - coding_master tool or RPC
+        - Foundation guides or system prompt
+        - Documentation or packaging
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      placeholder: Other approaches, workarounds, or related tools.
+
+  - type: checkboxes
+    id: scope
+    attributes:
+      label: Scope checks
+      options:
+        - label: This proposal respects the default read-only discovery model (no hidden installs or launches).
+          required: true
+        - label: I searched existing issues and did not find a duplicate.
+          required: true

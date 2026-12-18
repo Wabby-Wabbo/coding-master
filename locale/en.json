@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Coding Master",
+    "description": "Discovers popular local coding CLIs behind one registry and ships an engineering foundation adapted from deepseek-claude-code-starter. Open the Coding Master icon in the left sidebar to inspect cached availability and versions across AI coding agents, code-intelligence tools, and delivery toolchains. In chat, the coding_master tool offers overview, refresh, and guide actions for loading 16 rule and role-playbook guides. Discovery is read-only: it resolves registered commands on PATH and runs only their fixed version flag; it never installs, upgrades, or launches coding tools. The foundation adds one compact system-prompt section (not a global tool gate). Use the bundle row to disable it, or set injectFoundation, detectionTimeoutMs, and cacheTtlSeconds in its config. Results are served only through DSH's authenticated RPC and are not sent to third parties."
+  }
+}

@@ -1,0 +1,79 @@
+name: Bug report
+description: Report a reproducible problem in Coding Master.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping improve Coding Master. Please remove secrets, tokens, private paths, and personal data from logs before posting.
+
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Coding Master version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+
+  - type: input
+    id: dsh-version
+    attributes:
+      label: DSH version
+      description: Find this in DSH settings or the installed package metadata.
+      placeholder: "0.3.0-rc.3"
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Operating system and Node.js version
+      placeholder: "Windows 11, Node.js 24.20.0"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open the Coding Master panel
+        2. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      placeholder: What did you expect to happen?
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      placeholder: What happened instead?
+    validations:
+      required: true
+
+  - type: textarea
+    id: diagnostics
+    attributes:
+      label: Relevant diagnostics
+      description: Logs, error codes, screenshots, or tool output after removing sensitive information.
+      placeholder: Paste only the relevant lines.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and did not find the same problem.
+          required: true
+        - label: I removed secrets and personal data from this report.
+          required: true
+        - label: This report does not disclose a security vulnerability.
+          required: true

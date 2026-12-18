@@ -1,0 +1,4 @@
+- insert:
+    - id: coding-master
+      name: coding-master
+      config: {}

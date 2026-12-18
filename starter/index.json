@@ -1,0 +1,221 @@
+{
+  "version": "0.1.0",
+  "title": "Coding Master foundation",
+  "upstream": {
+    "name": "deepseek-claude-code-starter",
+    "repository": "https://github.com/YuhaoLin2005/deepseek-claude-code-starter",
+    "commit": "051d8952dc7bb3f17b7d7af25d2bcc1be9049c94",
+    "license": "MIT",
+    "adaptedAt": "2026-12-18"
+  },
+  "guides": [
+    {
+      "id": "rule-yagni",
+      "kind": "rule",
+      "title": {
+        "en": "YAGNI: the six-rung decision ladder",
+        "zh": "YAGNI：六阶实现决策阶梯"
+      },
+      "summary": {
+        "en": "Apply a six-rung ladder to skip speculative work while preserving explicit requirements, safety, validation, and checks for non-trivial logic.",
+        "zh": "用六阶阶梯跳过推测性工作，同时保留明确需求、安全、边界校验与对非平凡逻辑的可运行检查。"
+      },
+      "file": "rules/yagni.md"
+    },
+    {
+      "id": "rule-code-quality",
+      "kind": "rule",
+      "title": {
+        "en": "Code quality: readable, cohesive, verifiable",
+        "zh": "代码质量：可读、内聚、可验证"
+      },
+      "summary": {
+        "en": "Write readable, cohesive code with boundary validation, explicit error handling, pragmatic immutability, and a short pre-completion audit.",
+        "zh": "编写可读、内聚的代码，做好边界校验与显式错误处理，按需使用不可变写法，并在完成前做一次简短审计。"
+      },
+      "file": "rules/code-quality.md"
+    },
+    {
+      "id": "rule-security",
+      "kind": "rule",
+      "title": {
+        "en": "Security: defend along trust boundaries",
+        "zh": "安全：沿信任边界设防"
+      },
+      "summary": {
+        "en": "Defend along trust boundaries with secret handling, access control, injection and network safeguards, dependency checks, a public-repo checklist, and leak response.",
+        "zh": "沿信任边界设防，覆盖凭据管理、访问控制、注入与网络防护、依赖风险、公开仓库检查清单及疑似泄露的响应。"
+      },
+      "file": "rules/security.md"
+    },
+    {
+      "id": "rule-testing",
+      "kind": "rule",
+      "title": {
+        "en": "Testing: risk-based, evidence-driven",
+        "zh": "测试：以风险驱动验证"
+      },
+      "summary": {
+        "en": "Select test levels by risk, apply TDD when behavior is clear, use Arrange-Act-Assert, run narrow-to-broad checks, and treat coverage as a signal rather than a universal target.",
+        "zh": "按风险选择测试层级，行为明确时使用 TDD，遵循 Arrange-Act-Assert，从窄到宽运行检查，并把覆盖率视为信号而非统一目标。"
+      },
+      "file": "rules/testing.md"
+    },
+    {
+      "id": "rule-workflow",
+      "kind": "rule",
+      "title": {
+        "en": "Workflow: inspect, plan, change minimally, verify",
+        "zh": "工作流：先检查、小步修改、真实验证"
+      },
+      "summary": {
+        "en": "Inspect and plan first, keep changes minimal while preserving user work, snapshot only when authorized, verify with real commands, and report evidence.",
+        "zh": "先检查与规划，在保留用户工作的前提下最小改动，仅在获授权时做快照，用真实命令验证并报告证据。"
+      },
+      "file": "rules/workflow.md"
+    },
+    {
+      "id": "rule-performance",
+      "kind": "rule",
+      "title": {
+        "en": "Performance: measure first, then optimize",
+        "zh": "性能：先测量，再优化"
+      },
+      "summary": {
+        "en": "Locate bottlenecks with measurements, remove N+1 and unbounded work, use complexity heuristics, and follow host model and context settings instead of hardcoded assumptions.",
+        "zh": "用测量定位瓶颈，消除 N+1 与无界工作，运用复杂度经验法则，并遵循宿主的模型与上下文设置而非写死假设。"
+      },
+      "file": "rules/performance.md"
+    },
+    {
+      "id": "rule-patterns",
+      "kind": "rule",
+      "title": {
+        "en": "Patterns: reuse proven solutions, avoid forced patterns",
+        "zh": "模式：复用成熟方案，不硬套模式"
+      },
+      "summary": {
+        "en": "Reuse proven projects only after license and security review, apply patterns such as Repository or API envelopes only when useful, and avoid speculative abstraction.",
+        "zh": "仅在完成许可证与安全审查后复用成熟项目，只在确有价值时采用 Repository 或 API envelope 等模式，避免推测性抽象。"
+      },
+      "file": "rules/patterns.md"
+    },
+    {
+      "id": "playbook-planner",
+      "kind": "playbook",
+      "title": {
+        "en": "Planner: turn requirements into an executable plan",
+        "zh": "规划者：把需求变成可执行计划"
+      },
+      "summary": {
+        "en": "Turn a multi-step request into a phased, dependency-aware plan with affected files, risks, test strategy, and clear done criteria.",
+        "zh": "把多步骤需求整理为分阶段、依赖清晰的计划，包含受影响文件、风险、测试策略和明确的完成标准。"
+      },
+      "file": "playbooks/planner.md"
+    },
+    {
+      "id": "playbook-architect",
+      "kind": "playbook",
+      "title": {
+        "en": "Architect: compare trade-offs before recommending",
+        "zh": "架构师：先比较取舍，再给建议"
+      },
+      "summary": {
+        "en": "Compare architectural options against requirements, simplicity, coupling, testability, and operational cost, then recommend a path with risks and migration steps.",
+        "zh": "围绕需求契合度、简洁性、耦合、可测试性与运维成本比较架构选项，并给出带风险与迁移步骤的推荐方案。"
+      },
+      "file": "playbooks/architect.md"
+    },
+    {
+      "id": "playbook-senior-dev",
+      "kind": "playbook",
+      "title": {
+        "en": "Implementer: smallest complete, verified change",
+        "zh": "实现者：把改动做小、做完整"
+      },
+      "summary": {
+        "en": "Implement complex changes within existing conventions, add focused tests, self-review for correctness, security, and performance, and verify with real checks.",
+        "zh": "沿用现有约定完成复杂改动，补充聚焦的测试，自审正确性、安全与性能，并用真实检查验证。"
+      },
+      "file": "playbooks/senior-dev.md"
+    },
+    {
+      "id": "playbook-tdd-guide",
+      "kind": "playbook",
+      "title": {
+        "en": "TDD guide: red, green, refactor",
+        "zh": "TDD 指南：红、绿、重构"
+      },
+      "summary": {
+        "en": "Drive a small RED → GREEN → REFACTOR loop for clear behavior: prove the test fails first, write the simplest implementation, then refactor under green tests.",
+        "zh": "针对明确行为推进小型 RED → GREEN → REFACTOR 循环：先证明测试失败，再写最简实现，最后在绿色状态下重构。"
+      },
+      "file": "playbooks/tdd-guide.md"
+    },
+    {
+      "id": "playbook-code-reviewer",
+      "kind": "playbook",
+      "title": {
+        "en": "Code reviewer: high-confidence, actionable findings",
+        "zh": "代码审查者：高置信、可行动的审查"
+      },
+      "summary": {
+        "en": "Review changes for correctness, security, quality, performance, and tests, reporting each high-confidence finding with severity, file:line, impact, and a concrete fix.",
+        "zh": "从正确性、安全、质量、性能与测试角度审查改动，为每个高置信问题报告严重级别、file:line、影响与具体修复。"
+      },
+      "file": "playbooks/code-reviewer.md"
+    },
+    {
+      "id": "playbook-security-reviewer",
+      "kind": "playbook",
+      "title": {
+        "en": "Security reviewer: map trust boundaries, verify findings",
+        "zh": "安全审查者：画清信任边界，验证问题"
+      },
+      "summary": {
+        "en": "Review authentication, authorization, input handling, secrets, dependencies, and network exposure, with evidence-backed findings and a safe response to suspected leaks.",
+        "zh": "审查认证授权、输入处理、凭据、依赖与网络暴露，给出有证据支撑的问题，并安全处置疑似泄露。"
+      },
+      "file": "playbooks/security-reviewer.md"
+    },
+    {
+      "id": "playbook-build-error-resolver",
+      "kind": "playbook",
+      "title": {
+        "en": "Build error resolver: reproduce, then fix one thing at a time",
+        "zh": "构建排错者：先复现，再一次改一处"
+      },
+      "summary": {
+        "en": "Reproduce the build failure first, trace the root cause, change one thing at a time with verification, and finish with a full repository-defined build check.",
+        "zh": "先复现构建失败并追到根因，每次只改一处并立即验证，最后运行仓库定义的完整构建检查。"
+      },
+      "file": "playbooks/build-error-resolver.md"
+    },
+    {
+      "id": "playbook-doc-updater",
+      "kind": "playbook",
+      "title": {
+        "en": "Documentation updater: keep docs faithful to behavior",
+        "zh": "文档更新者：让文档忠实于行为"
+      },
+      "summary": {
+        "en": "Find every document affected by a code change, accurately update behavior, configuration, examples, and any changelog details, and verify examples where feasible.",
+        "zh": "找出受代码改动影响的全部文档，按仓库惯例准确更新行为、配置、示例与变更记录，并在可行时验证示例。"
+      },
+      "file": "playbooks/doc-updater.md"
+    },
+    {
+      "id": "playbook-rust-reviewer",
+      "kind": "playbook",
+      "title": {
+        "en": "Rust reviewer: safety, ownership, and performance",
+        "zh": "Rust 审查者：安全、所有权与性能"
+      },
+      "summary": {
+        "en": "Review Rust for unsafe soundness, panics, ownership, concurrency, performance, and idiomatic APIs, running cargo test and clippy when available.",
+        "zh": "审查 Rust 的 unsafe 健全性、panic、所有权、并发、性能与惯用 API，并在可用时运行 cargo test 与 clippy。"
+      },
+      "file": "playbooks/rust-reviewer.md"
+    }
+  ]
+}

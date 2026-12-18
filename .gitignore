@@ -1,0 +1,23 @@
+# Dependencies and local tooling
+node_modules/
+.npm-cache/
+.tools/
+*.log
+debug.log
+
+# Build outputs
+dist/
+*.tgz
+
+# Scratch, upstream bootstrap material, and workspace-only research files
+_scratch/
+_inspect/
+_upstream/
+external_pdfs/
+pdf_text/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
