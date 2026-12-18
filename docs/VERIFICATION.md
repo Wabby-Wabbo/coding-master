@@ -71,6 +71,32 @@ tree and real UI automation):
   **更换指南** returned focus to the active guide picker button;
 - the previously viewed `wander` conversation was restored after testing.
 
+## GitHub publication checks
+
+- Repository: [Wabby-Wabbo/coding-master](https://github.com/Wabby-Wabbo/coding-master)
+  — public, default branch `main`, Issues enabled, topics set.
+- GitHub Actions workflow `.github/workflows/ci.yml` runs `npm ci`,
+  `npm run check`, `npm run build`, `npm pack`, and artifact upload on
+  **Ubuntu and Windows with Node.js 24** using the current major versions of
+  `actions/checkout`, `actions/setup-node`, and `actions/upload-artifact`.
+- CI run [50258984352](https://github.com/Wabby-Wabbo/coding-master/actions/runs/50258984352)
+  — **success** (attempt 3, commit `e79b9c0`): both `Node 24.x on ubuntu-latest`
+  and `Node 24.x on windows-latest` passed.
+- An earlier matrix using Node.js 22 failed because that Node release does
+  not support the explicit `--test-isolation=none` test flag. The project now
+  declares Node.js `>=24`; the Node 24 matrix passed before and after that
+  declaration.
+- While the repository was private, GitHub refused to start new Action jobs
+  on the account's billing/spending-limit check. After changing the
+  repository to public, the failed workflow was rerun and passed. The
+  Actions tab and repository remain public.
+- Published tag and release: `v0.1.0`, with the tested
+  `coding-master-0.1.0.tgz` and `build-manifest.json` as release assets.
+- Working tree check: the tracked file list contains only the plugin,
+  starter pack, docs, tests, and GitHub repository files; workspace-only
+  research folders and build artifacts are ignored. A scan of tracked files
+  found no GitHub tokens, private keys, or cloud access key literals.
+
 ## Defects found and corrected during verification
 
 1. Passing `ctx.locale.getSnapshot` unbound to `useSyncExternalStore` crashed
@@ -103,8 +129,8 @@ tree and real UI automation):
   (via `npm.cmd`) actually completed on this machine. Other registered
   commands were resolved as missing by the host environment.
 - Linux/macOS probing and host-side runtime behavior were not live-tested;
-  Windows was the only live environment. The `git` command was unavailable
-  in this environment, so no commit was created.
+  Windows was the only live DSH environment. Ubuntu and Windows offline CI
+  checks passed on GitHub Actions.
 - DSH logs contained the one slot-crash stack from the first client build;
   after the locale fix and subsequent reloads, no new `slot.crashed` entry
   appeared.

@@ -19,7 +19,7 @@ mkdirSync(outDir, { recursive: true })
 
 const topFiles = [
   'package.json', 'index.js', 'client.js', 'cordis.patch.yml', 'icon.svg',
-  'README.md', 'LICENSE', 'THIRD_PARTY_NOTICES.md', 'CHANGELOG.md',
+  'README.md', 'LICENSE', 'THIRD_PARTY_NOTICES.md', 'CONTRIBUTING.md', 'SECURITY.md', 'CHANGELOG.md',
 ]
 const directories = ['lib', 'starter', 'locale', 'docs']
 

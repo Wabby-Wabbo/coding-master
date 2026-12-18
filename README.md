@@ -8,7 +8,8 @@
 0.1.0 先把两件事跑通：**一个只读的本地编程工具注册表**，以及**一套以 `deepseek-claude-code-starter` 为基石的 DSH 原生工程指南**。
 
 当前版本：`0.1.0` · 兼容 DSH `^0.3.0-rc.3` · MIT
-仓库：[Wabby-Wabbo/coding-master](https://github.com/Wabby-Wabbo/coding-master)（私有）
+
+仓库：[Wabby-Wabbo/coding-master](https://github.com/Wabby-Wabbo/coding-master)（公开）
 
 ## 这个版本提供什么
 
@@ -30,7 +31,7 @@
 
 ## 安装与启用
 
-本目录本身就是一个 DSH bundle 包（`package.json` 声明 `dsh.bundle.patch` 与 `dsh.client`）。先获取仓库（私有仓库需要已获授权的 GitHub 账号）：
+本目录本身就是一个 DSH bundle 包（`package.json` 声明 `dsh.bundle.patch` 与 `dsh.client`）。先获取仓库：
 
 ```powershell
 git clone https://github.com/Wabby-Wabbo/coding-master.git
@@ -70,6 +71,10 @@ node scripts/build.mjs
 - **重新扫描**：触发一次新的探测；失败时保留上一次结果并在顶部提示。
 
 探测结果默认缓存 60 秒。可通过 `coding_master` 的 `refresh` 或面板按钮强制刷新。
+
+### 发布包
+
+GitHub Release `v0.1.0` 提供 [coding-master-0.1.0.tgz](https://github.com/Wabby-Wabbo/coding-master/releases/download/v0.1.0/coding-master-0.1.0.tgz) 与 [build-manifest.json](https://github.com/Wabby-Wabbo/coding-master/releases/download/v0.1.0/build-manifest.json)（SHA-256 清单）。源码与变更记录分别见仓库的 `main` 分支与 [CHANGELOG.md](CHANGELOG.md)。
 
 ### 让代理使用
 
