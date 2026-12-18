@@ -57,7 +57,7 @@ node scripts/build.mjs
 
 在本机 DSH `0.3.0-rc.3` 上，这组命令得到 **13 tools / 16 guides 校验通过、28/28 测试通过**，并完成了实际安装、面板操作与 `coding_master` 调用验证。截图限制与完整证据见 [docs/VERIFICATION.md](docs/VERIFICATION.md)。
 
-仓库配置了 GitHub Actions（[`.github/workflows/ci.yml`](.github/workflows/ci.yml)）：在 Ubuntu 与 Windows、Node.js 22 与 24 上执行 `npm run check`、构建、打包，并上传 `coding-master-0.1.0.tgz` 构建产物。实际运行记录见 [Actions](https://github.com/Wabby-Wabbo/coding-master/actions/workflows/ci.yml)。
+仓库配置了 GitHub Actions（[`.github/workflows/ci.yml`](.github/workflows/ci.yml)）：在 Ubuntu 与 Windows、Node.js 24 上执行 `npm run check`、构建、打包，并上传 `coding-master-0.1.0.tgz` 构建产物。实际运行记录见 [Actions](https://github.com/Wabby-Wabbo/coding-master/actions/workflows/ci.yml)。
 
 ## 使用
 
