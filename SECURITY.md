@@ -6,7 +6,7 @@ Security fixes are applied to the latest `0.1.x` release line while the project 
 
 ## Reporting a vulnerability
 
-Please report suspected vulnerabilities privately through this repository's **Security** tab using **Report a vulnerability** (GitHub private vulnerability reporting). Do not open a public issue containing exploit details, tokens, private paths, or other sensitive data.
+Please report suspected vulnerabilities privately. If this repository offers **Security → Report a vulnerability** (GitHub private vulnerability reporting), use that form. Otherwise, contact the repository owner privately through the contact details on their GitHub profile. Do not open a public issue containing exploit details, tokens, private paths, or other sensitive data.
 
 Include:
 
