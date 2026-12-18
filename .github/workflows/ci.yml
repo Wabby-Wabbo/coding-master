@@ -42,7 +42,7 @@ jobs:
         run: npm pack --ignore-scripts --pack-destination dist
 
       - name: Upload the package artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: coding-master-${{ matrix.os }}-node${{ matrix.node }}
           path: dist/coding-master-*.tgz
